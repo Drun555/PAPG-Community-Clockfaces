@@ -1,5 +1,16 @@
 [
   {
+    "title": "Now Playing",
+    "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
+    "author": "Drun555",
+    "zip": "Now%20Playing.zip",
+    "thumbnail": "thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png",
+    "tags": [
+      "Home Assistant"
+    ],
+    "resolution": null
+  },
+  {
     "title": "Tetris Clone",
     "description": "Name speaks for itself",
     "author": "Drun555",
