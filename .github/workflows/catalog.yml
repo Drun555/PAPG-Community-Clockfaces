@@ -1,0 +1,43 @@
+name: Update clockface catalog
+
+on:
+  push:
+    branches: ['**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clockface-catalog-${{ github.ref }}
+
+jobs:
+  catalog:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Generate and commit catalog
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin "$GITHUB_REF"
+            git reset --hard FETCH_HEAD
+            python3 .github/scripts/build_catalog.py
+            git add -- README.md manifest.json thumbnails/
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+
+            git commit -m 'Update clockface catalog'
+            if git push origin "HEAD:$GITHUB_REF"; then
+              exit 0
+            fi
+            if [ "$attempt" = 3 ]; then
+              exit 1
+            fi
+          done
