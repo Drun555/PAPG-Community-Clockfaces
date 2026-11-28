@@ -3,7 +3,7 @@
     "title": "Now Playing",
     "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
     "author": "Drun555",
-    "version": "1.2",
+    "version": "1.3",
     "zip": "Now%20Playing.zip",
     "thumbnail": "thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png",
     "tags": [
@@ -40,7 +40,7 @@
     "title": "Today",
     "description": "Local time, date, and the countdown to today's next Home Assistant calendar event.",
     "author": "Drun555",
-    "version": "1.0",
+    "version": "1.1",
     "zip": "Today.zip",
     "thumbnail": "thumbnails/0342a138-503c-5327-94fa-8296bfa43a14.png",
     "tags": [
