@@ -1,3 +1,3 @@
 | Preview | Name | Description | Author |
 | --- | --- | --- | --- |
-| ![Pocket Drop](./thumbnails/a15759ab-7457-5c58-90f5-af109c2bee66.png) | [Pocket Drop](./Pocket%20Drop.zip) | A pixel puzzle with seven falling shapes. Stack the pieces to clear rows. | Drun555 |
+| ![Tetris Clone](./thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png) | [Tetris Clone](./Tetris%20Clone.zip) | Name speaks for itself | Drun555 |

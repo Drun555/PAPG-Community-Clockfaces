@@ -1,10 +1,10 @@
 [
   {
-    "title": "Pocket Drop",
-    "description": "A pixel puzzle with seven falling shapes. Stack the pieces to clear rows.",
+    "title": "Tetris Clone",
+    "description": "Name speaks for itself",
     "author": "Drun555",
-    "zip": "Pocket%20Drop.zip",
-    "thumbnail": "thumbnails/a15759ab-7457-5c58-90f5-af109c2bee66.png",
+    "zip": "Tetris%20Clone.zip",
+    "thumbnail": "thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png",
     "tags": [],
     "resolution": {
       "width": 64,
