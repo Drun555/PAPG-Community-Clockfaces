@@ -10,5 +10,16 @@
       "width": 64,
       "height": 64
     }
+  },
+  {
+    "title": "ToDo List",
+    "description": "A full-screen Home Assistant task list that scrolls in both directions and crosses out completed items.",
+    "author": "Drun555",
+    "zip": "ToDo%20List.zip",
+    "thumbnail": "thumbnails/4da77c7d-bc7d-50f9-8b1b-b4d9a8c240da.png",
+    "tags": [
+      "Home Assistant"
+    ],
+    "resolution": null
   }
 ]
