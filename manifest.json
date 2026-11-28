@@ -3,6 +3,7 @@
     "title": "Now Playing",
     "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
     "author": "Drun555",
+    "version": "1.1",
     "zip": "Now%20Playing.zip",
     "thumbnail": "thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png",
     "tags": [
@@ -14,6 +15,7 @@
     "title": "Tetris Clone",
     "description": "Name speaks for itself",
     "author": "Drun555",
+    "version": "1.2",
     "zip": "Tetris%20Clone.zip",
     "thumbnail": "thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png",
     "tags": [],
@@ -26,6 +28,7 @@
     "title": "ToDo List",
     "description": "A full-screen Home Assistant task list that scrolls in both directions and crosses out completed items.",
     "author": "Drun555",
+    "version": "1.0",
     "zip": "ToDo%20List.zip",
     "thumbnail": "thumbnails/4da77c7d-bc7d-50f9-8b1b-b4d9a8c240da.png",
     "tags": [

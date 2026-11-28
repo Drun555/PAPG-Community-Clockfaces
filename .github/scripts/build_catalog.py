@@ -24,6 +24,7 @@ LUA_TOKENS = re.compile(
 LUA_ESCAPE = re.compile(r"\\(?:z\s*|u\{[0-9a-fA-F]+\}|x[0-9a-fA-F]{2}|\d{1,3}|.)", re.DOTALL)
 UUID_THUMBNAIL = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}\.png")
 TAG_KEYWORDS = re.compile(r"\b(?:" + "|".join(map(re.escape, TAGS)) + r")\b", re.IGNORECASE)
+VERSION = re.compile(r"(?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){1,2}")
 MARKDOWN_ESCAPES = str.maketrans({char: f"&#{ord(char)};" for char in r"\`*_[]~<>!&|"})
 
 
@@ -96,8 +97,11 @@ def read_clockface(path, relative_path):
 
     source = source.replace("\r\n", "\n").replace("\r", "\n")
     tokens = [token for token in LUA_TOKENS.finditer(source) if token["comment"] is None]
-    meta = table_fields(tokens, "meta", {"title", "description", "author"})
+    meta = table_fields(tokens, "meta", {"title", "description", "author", "version"})
     metadata = {key: lua_string(token) for key, token in meta.items()}
+    version = metadata.get("version")
+    if version is None or VERSION.fullmatch(version) is None:
+        raise ValueError('meta.version must be a string like "1.0" or "1.0.1"')
     canvas = table_fields(tokens, "canvas", {"width", "height"})
     width, height = (dimension(canvas.get(axis)) for axis in ("width", "height"))
     keywords = {match[0].lower() for token in tokens for match in TAG_KEYWORDS.finditer(token[0])}
@@ -114,6 +118,7 @@ def read_clockface(path, relative_path):
         "title": metadata.get("title") or path.stem,
         "description": metadata.get("description") or "",
         "author": metadata.get("author") or "",
+        "version": version,
         "zip": quote(relative_path),
         "thumbnail": thumbnail,
         "tags": [tag for keyword, tag in TAGS.items() if keyword in keywords],
