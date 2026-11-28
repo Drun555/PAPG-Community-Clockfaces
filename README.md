@@ -1,2 +1,2 @@
-| thumbnail | имя | описание | автор |
+| Preview | Name | Description | Author |
 | --- | --- | --- | --- |

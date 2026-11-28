@@ -122,7 +122,7 @@ def read_clockface(path, relative_path):
 
 
 def markdown_table(entries):
-    lines = ["| thumbnail | имя | описание | автор |", "| --- | --- | --- | --- |"]
+    lines = ["| Preview | Name | Description | Author |", "| --- | --- | --- | --- |"]
     for entry in entries:
         title, description, author = (
             " ".join(entry[key].split()).translate(MARKDOWN_ESCAPES)
