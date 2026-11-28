@@ -3,3 +3,4 @@
 | ![Now Playing](./thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png) | [Now Playing](./Now%20Playing.zip) | Full-screen Home Assistant artwork with the current artist, track, and playback progress. | Drun555 |
 | ![Tetris Clone](./thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png) | [Tetris Clone](./Tetris%20Clone.zip) | Name speaks for itself | Drun555 |
 | ![ToDo List](./thumbnails/4da77c7d-bc7d-50f9-8b1b-b4d9a8c240da.png) | [ToDo List](./ToDo%20List.zip) | A full-screen Home Assistant task list that scrolls in both directions and crosses out completed items. | Drun555 |
+| ![Today](./thumbnails/0342a138-503c-5327-94fa-8296bfa43a14.png) | [Today](./Today.zip) | Local time, date, and the countdown to today's next Home Assistant calendar event. | Drun555 |

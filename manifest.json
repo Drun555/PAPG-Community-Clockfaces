@@ -35,5 +35,17 @@
       "Home Assistant"
     ],
     "resolution": null
+  },
+  {
+    "title": "Today",
+    "description": "Local time, date, and the countdown to today's next Home Assistant calendar event.",
+    "author": "Drun555",
+    "version": "1.0",
+    "zip": "Today.zip",
+    "thumbnail": "thumbnails/0342a138-503c-5327-94fa-8296bfa43a14.png",
+    "tags": [
+      "Home Assistant"
+    ],
+    "resolution": null
   }
 ]
