@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "title": "Pocket Drop",
+    "description": "A pixel clock with a falling-block game. Stack dominoes and three-cell pieces to clear rows.",
+    "author": "OpenAI Codex",
+    "zip": "Pocket%20Drop.zip",
+    "thumbnail": "thumbnails/a15759ab-7457-5c58-90f5-af109c2bee66.png",
+    "tags": [],
+    "resolution": {
+      "width": 64,
+      "height": 64
+    }
+  }
+]
