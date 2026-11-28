@@ -3,7 +3,7 @@
     "title": "Now Playing",
     "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
     "author": "Drun555",
-    "version": "1.1",
+    "version": "1.2",
     "zip": "Now%20Playing.zip",
     "thumbnail": "thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png",
     "tags": [
