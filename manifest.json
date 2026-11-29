@@ -22,6 +22,16 @@
     "resolution": null
   },
   {
+    "title": "Running T-Rex",
+    "description": "A black-and-white pixel-art T. rex running across the screen.",
+    "author": "Drun555",
+    "version": "1.0",
+    "zip": "Running%20T-Rex.zip",
+    "thumbnail": "thumbnails/216ce5e7-9a7b-5655-9f9a-c124990306a0.png",
+    "tags": [],
+    "resolution": null
+  },
+  {
     "title": "Scoreboard",
     "description": "A simple scoreboard with three styles",
     "author": "Drun555",
