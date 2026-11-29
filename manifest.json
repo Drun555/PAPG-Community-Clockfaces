@@ -1,5 +1,15 @@
 [
   {
+    "title": "Any Tetris",
+    "description": "Tetris for any screen. Also with optional autoplay!",
+    "author": "Drun555",
+    "version": "1.0",
+    "zip": "Any%20Tetris.zip",
+    "thumbnail": "thumbnails/5223c3ee-e5dd-5751-b2d4-dc9c02b3af4b.png",
+    "tags": [],
+    "resolution": null
+  },
+  {
     "title": "Now Playing",
     "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
     "author": "Drun555",

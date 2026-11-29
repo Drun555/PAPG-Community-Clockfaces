@@ -1,5 +1,6 @@
 | Preview | Name | Description | Author |
 | --- | --- | --- | --- |
+| ![Any Tetris](./thumbnails/5223c3ee-e5dd-5751-b2d4-dc9c02b3af4b.png) | [Any Tetris](./Any%20Tetris.zip) | Tetris for any screen. Also with optional autoplay&#33; | Drun555 |
 | ![Now Playing](./thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png) | [Now Playing](./Now%20Playing.zip) | Full-screen Home Assistant artwork with the current artist, track, and playback progress. | Drun555 |
 | ![Scoreboard](./thumbnails/6a3b5c77-4892-52bb-8d22-c707d643fe81.png) | [Scoreboard](./Scoreboard.zip) | A simple scoreboard with three styles | Drun555 |
 | ![Tetris Clone](./thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png) | [Tetris Clone](./Tetris%20Clone.zip) | Name speaks for itself | Drun555 |
