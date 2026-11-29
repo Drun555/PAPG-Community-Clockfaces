@@ -12,6 +12,16 @@
     "resolution": null
   },
   {
+    "title": "Scoreboard",
+    "description": "A simple scoreboard with three styles",
+    "author": "Drun555",
+    "version": "1.0",
+    "zip": "Scoreboard.zip",
+    "thumbnail": "thumbnails/6a3b5c77-4892-52bb-8d22-c707d643fe81.png",
+    "tags": [],
+    "resolution": null
+  },
+  {
     "title": "Tetris Clone",
     "description": "Name speaks for itself",
     "author": "Drun555",
