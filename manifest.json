@@ -34,6 +34,16 @@
     "resolution": null
   },
   {
+    "title": "Pomodoro",
+    "description": "A pixel focus timer with alternating work and break sessions.",
+    "author": "Drun555",
+    "version": "1.5",
+    "zip": "Pomodoro.zip",
+    "thumbnail": "thumbnails/78c92c9d-3c9a-5afa-8ab4-549d30375ef1.png",
+    "tags": [],
+    "resolution": null
+  },
+  {
     "title": "Running T-Rex",
     "description": "A black-and-white pixel-art T. rex running across the screen.",
     "author": "Drun555",
