@@ -3,6 +3,7 @@
 | ![Any Tetris](./thumbnails/5223c3ee-e5dd-5751-b2d4-dc9c02b3af4b.png) | [Any Tetris](./Any%20Tetris.zip) | Tetris for any screen. Also with optional autoplay&#33; | Drun555 |
 | ![Bing Clockface](./thumbnails/3bf8a674-8b2f-53e5-8399-d945a0f7f820.png) | [Bing Clockface](./Bing%20Clockface.zip) | Local time over Bing’s daily photograph, with adaptive contrast. | Drun555 |
 | ![Current Weather](./thumbnails/fd66e416-296e-592a-ab9d-b497cb5873a9.png) | [Current Weather](./Current%20Weather.zip) | Seasonal alpine landscapes with current conditions. Forecast by Open-Meteo. | Drun555 |
+| ![Matrix](./thumbnails/35f40690-2f7d-557f-968b-d8d1cb1ba388.png) | [Matrix](./Matrix.zip) | Green digital rain occasionally resolves into your phrases in sequence. | Drun555 |
 | ![Now Playing](./thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png) | [Now Playing](./Now%20Playing.zip) | Full-screen Home Assistant artwork with the current artist, track, and playback progress. | Drun555 |
 | ![Pomodoro](./thumbnails/78c92c9d-3c9a-5afa-8ab4-549d30375ef1.png) | [Pomodoro](./Pomodoro.zip) | A pixel focus timer with alternating work and break sessions. | Drun555 |
 | ![Running T-Rex](./thumbnails/216ce5e7-9a7b-5655-9f9a-c124990306a0.png) | [Running T-Rex](./Running%20T-Rex.zip) | A black-and-white pixel-art T. rex running across the screen. | Drun555 |
