@@ -5,6 +5,7 @@
 | ![Now Playing](./thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png) | [Now Playing](./Now%20Playing.zip) | Full-screen Home Assistant artwork with the current artist, track, and playback progress. | Drun555 |
 | ![Running T-Rex](./thumbnails/216ce5e7-9a7b-5655-9f9a-c124990306a0.png) | [Running T-Rex](./Running%20T-Rex.zip) | A black-and-white pixel-art T. rex running across the screen. | Drun555 |
 | ![Scoreboard](./thumbnails/6a3b5c77-4892-52bb-8d22-c707d643fe81.png) | [Scoreboard](./Scoreboard.zip) | A simple scoreboard with three styles | Drun555 |
+| ![Snowfall](./thumbnails/4f7e9139-8756-5929-902f-66ceda62b490.png) | [Snowfall](./Snowfall.zip) | Falling snow with gently spinning ice crystals. | Drun555 |
 | ![Stocks](./thumbnails/2249f2eb-fe50-53e2-9b4d-3c824602e95d.png) | [Stocks](./Stocks.zip) | US stock prices and daily changes for a custom list of tickers. | Drun555 |
 | ![Tetris Clone](./thumbnails/f42ed541-eb4f-53f7-a258-c063c9d5d084.png) | [Tetris Clone](./Tetris%20Clone.zip) | Name speaks for itself | Drun555 |
 | ![ToDo List](./thumbnails/4da77c7d-bc7d-50f9-8b1b-b4d9a8c240da.png) | [ToDo List](./ToDo%20List.zip) | A full-screen Home Assistant task list that scrolls in both directions and crosses out completed items. | Drun555 |
