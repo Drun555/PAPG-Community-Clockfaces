@@ -1,6 +1,7 @@
 | Preview | Name | Description | Author |
 | --- | --- | --- | --- |
 | ![Any Tetris](./thumbnails/5223c3ee-e5dd-5751-b2d4-dc9c02b3af4b.png) | [Any Tetris](./Any%20Tetris.zip) | Tetris for any screen. Also with optional autoplay&#33; | Drun555 |
+| ![Current Weather](./thumbnails/fd66e416-296e-592a-ab9d-b497cb5873a9.png) | [Current Weather](./Current%20Weather.zip) | Seasonal alpine landscapes with current conditions. Forecast by Open-Meteo. | Drun555 |
 | ![Now Playing](./thumbnails/fdab2367-18e7-5219-9a86-c0ebaa7bdbf4.png) | [Now Playing](./Now%20Playing.zip) | Full-screen Home Assistant artwork with the current artist, track, and playback progress. | Drun555 |
 | ![Running T-Rex](./thumbnails/216ce5e7-9a7b-5655-9f9a-c124990306a0.png) | [Running T-Rex](./Running%20T-Rex.zip) | A black-and-white pixel-art T. rex running across the screen. | Drun555 |
 | ![Scoreboard](./thumbnails/6a3b5c77-4892-52bb-8d22-c707d643fe81.png) | [Scoreboard](./Scoreboard.zip) | A simple scoreboard with three styles | Drun555 |

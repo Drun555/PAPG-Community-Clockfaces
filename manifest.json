@@ -10,6 +10,18 @@
     "resolution": null
   },
   {
+    "title": "Current Weather",
+    "description": "Seasonal alpine landscapes with current conditions. Forecast by Open-Meteo.",
+    "author": "Drun555",
+    "version": "1.7",
+    "zip": "Current%20Weather.zip",
+    "thumbnail": "thumbnails/fd66e416-296e-592a-ab9d-b497cb5873a9.png",
+    "tags": [
+      "HTTP"
+    ],
+    "resolution": null
+  },
+  {
     "title": "Now Playing",
     "description": "Full-screen Home Assistant artwork with the current artist, track, and playback progress.",
     "author": "Drun555",
