@@ -10,6 +10,18 @@
     "resolution": null
   },
   {
+    "title": "Bing Clockface",
+    "description": "Local time over Bing’s daily photograph, with adaptive contrast.",
+    "author": "Drun555",
+    "version": "1.2",
+    "zip": "Bing%20Clockface.zip",
+    "thumbnail": "thumbnails/3bf8a674-8b2f-53e5-8399-d945a0f7f820.png",
+    "tags": [
+      "HTTP"
+    ],
+    "resolution": null
+  },
+  {
     "title": "Current Weather",
     "description": "Seasonal alpine landscapes with current conditions. Forecast by Open-Meteo.",
     "author": "Drun555",
